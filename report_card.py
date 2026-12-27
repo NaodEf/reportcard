@@ -2,14 +2,14 @@ name="naod"
 year=2
 height=1.75
 header="Hello there"
-print(header.upper())
+print(header.upper().center(80))
 print(f"My name is {name} and I am a year {year} student. I am conducting a survey on students grading and I want you to collaborate. Please provide your scores in the following questionaire: ")
 mathematics = int(input("Mathematics: "))
 physics = int(input("Physics: "))
 economics = int(input("Economics: "))
 inclusiveness = int(input("Inclusiveness: "))
-psycology = int(input("Psycology: "))
-average = (mathematics+physics+economics+inclusiveness+psycology)/5
+psychology = int(input("Psychology: "))
+average = (mathematics+physics+economics+inclusiveness+psychology)/5
 if average>=90:
     print(f"Thank you for your collaboration, I have reviewed your scores and your average is {average}. So based on this score your grade is A which shows you study consistently, understand the core concepts deeply, and turn in thorough, well-crafted work ahead of deadlines.")
 
